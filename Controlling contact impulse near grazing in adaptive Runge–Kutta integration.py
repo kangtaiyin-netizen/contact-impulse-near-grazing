@@ -7,8 +7,8 @@ tables and four figures from the equations and numerical test settings.
 Python 3.12.16, NumPy 2.3.5, SciPy 1.17.0, Matplotlib 3.10.8.
 Run from the directory containing this file:
     python -m pip install numpy==2.3.5 scipy==1.17.0 matplotlib==3.10.8
-    python p10_impulse.py --quick --out smoke
-    python p10_impulse.py --out results --workers 5
+    python "Controlling contact impulse near grazing in adaptive Runge–Kutta integration.py" --quick --out smoke
+    python "Controlling contact impulse near grazing in adaptive Runge–Kutta integration.py" --out results --workers 5
 
 There are no input data files or network requests. The quick run uses fewer
 phases and is not the paper dataset. Use the full run for comparisons.
